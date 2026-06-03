@@ -27,3 +27,23 @@ npm run dev
 ```
 
 http://localhost:3000 でアクセス
+
+## デプロイ
+
+このアプリはVercelで公開されています。
+
+**🌐 Live Demo**: https://todo-nextjs-cyan.vercel.app
+
+### Vercelへのデプロイ方法
+
+1. GitHubにプッシュ
+```bash
+git push origin main
+```
+
+2. Vercel CLIでデプロイ
+```bash
+vercel --prod
+```
+
+または、Vercel Dashboardから自動デプロイ設定が可能です。
